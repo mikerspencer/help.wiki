@@ -1,5 +1,7 @@
 # Computing foundations
 
+**Work in progress**
+
 [TOC]
 
 ## Intro

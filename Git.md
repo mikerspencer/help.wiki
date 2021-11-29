@@ -1,5 +1,7 @@
 # Git version control
 
+**Migration in progress - do not use**
+
 [TOC]
 
 ## Intro
@@ -7,13 +9,12 @@
 Git is software which helps you to manage changes to your files.
 It works especially well with plain text files, like code.
 For a quick Git lookup, [this guide](http://rogerdudler.github.io/git-guide/) is excellent.
-I strongly recommend working through the [Software Carpentry Git course](http://swcarpentry.github.io/git-novice/), remembering to change Github for Bitbucket (because we have an academic licence).
+I strongly recommend working through the [Software Carpentry Git course](http://swcarpentry.github.io/git-novice/).
 [Jenny Bryan's class](https://happygitwithr.com) on working with RStudio and Git is very good.
 
 This wiki will take you through some usual tasks, like starting a new project, your day-to-day workflow and working with others.
-If there are other things you would like to see here, please ask or [submit an issue](https://bitbucket.org/sruclees/help/issues).
 
-**Note: you can use tab to auto-complete directory and file names.**
+**Note: you can use tab to auto-complete directory and file names in the command line.**
 
 
 ## Starting a new project
@@ -37,37 +38,34 @@ If you are version controlling your whole project (not ideal with data, spreadsh
 If you are only version controlling code you can put the git directory in your code/repo folder.
 The only difference is where you run the ```git init``` command.
 
-First we can create a new repository on Bitbucket using the "+" icon on the left-hand menu.
-If you set the repo owner to sruclees you can assign your new repo to a project, which will help keep us organised.
+First we create a new repository on Github using the "New" icon.
+You may want to assign an organisation as owner of the repo, rather than yourself.
 You're then presented with an overview pane, with two options at the bottom: "I have an existing project" and "I'm starting from scratch".
-The existing project option describes the approach if you have an existing Git project on your local machine and want to connect it to Bitbucket.
+The existing project option describes the approach if you have an existing Git project on your local machine and want to connect it to Github.
 The from scratch option helps you if you do not have a Git project, but have an empty folder.
 Follow the appropriate choice and you'll be set.
 If you have an existing project which doesn't use Git, then the next section is for you.
 
 
-### Migrating an existing project to Bitbucket
+### Migrating an existing project to Github
 
-Do not worry about there being a *right* time to start using Bitbucket, it's designed to help you develop!
+Do not worry about there being a *right* time to start using Git/Github, it's designed to help you develop!
 
 This section will help if you have an existing project, which isn't using Git.
 
-First, you can create a remote mirror of your project in Bitbucket using the "+" icon on the left-hand menu.
-If you set the repo owner to sruclees you can assign your new repo to a project, which will help keep us organised.
-You're then presented with an overview pane, with two options at the bottom: "I have an existing project" and "I'm starting from scratch".
-Nearly ignore these, and we'll use a custom set below:
+First, you create a remote mirror of your project in Github using the "New" icon.
+You may want to assign an organisation as owner of the repo, rather than yourself.
+Add a licence and README, then create the repository.
+Use the green code button and copy the https/ssh link provided.
 
 ```bash
-# change directory (navigate) to the one you want to version control
+# change directory (navigate) to the one you want your version controlled directory in.
 cd Documents/project
 
-# Initialise it for use with Git
-git init
+# Clone (copy) the repository from Github
+git clone [link you copied from the code button]
 
-# Connect it to Bitbucket (get the link from the existing project help)
-git remote add origin https://...
-
-# Copy your existing work to Bitbucket
+# Copy your existing work to the new directory
 git add *
 git commit -m "initial commit"
 git push -u origin master
