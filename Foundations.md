@@ -15,6 +15,8 @@ If you've only got one copy - you've lost your work already.
 
 ## Security
 
+[Ten quick tips for staying safe online](https://doi.org/10.1371/journal.pcbi.1008563)
+
 ### Online privacy
 
 ### IT security
