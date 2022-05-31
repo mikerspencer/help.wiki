@@ -39,7 +39,7 @@ For further learning consider the following resources:
 * [Sending dashboard emails](https://github.com/rstudio/beyond-dashboard-fatigue)
 * [First package in an hour](https://www.pipinghotdata.com/posts/2020-10-25-your-first-r-package-in-1-hour/)
 * [Shiny tutorial](https://deanattali.com/blog/building-shiny-apps-tutorial/)
-
+* [Using parquet files can hugely speed up your code](https://www.rstudio.com/blog/speed-up-data-analytics-with-parquet-files/)
 
 
 If you have questions [Stack Overflow](https://stackoverflow.com/questions/tagged/r) probably has an answer already, and the [#rstats](https://twitter.com/hashtag/rstats) handle on Twitter is well used.
