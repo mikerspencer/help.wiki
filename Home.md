@@ -29,7 +29,8 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * This is a great paper on scientific workflows: <https://doi.org/10.1371/journal.pcbi.1005510>.
 * Developing a modern data workflow for regularly updated data: <https://doi.org/10.1371/journal.pbio.3000125>.
 * Working with significance (p values): <https://doi.org/10.1038/d41586-019-00857-9>.
-* citations in markdown: <https://www.datasurg.net/2019/05/09/bibliographies-in-rstudio-markdown-are-difficult-heres-how-to-make-it-easy/>.
+* Citations in markdown: <https://www.datasurg.net/2019/05/09/bibliographies-in-rstudio-markdown-are-difficult-heres-how-to-make-it-easy/>.
+* Getting your code checked and checking the work of others reduces mistakes and improves your skills. Some great tips here on code review: <https://doi.org/10.1093/aje/kwab092>.
 
 ### Software and data
 
