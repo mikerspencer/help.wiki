@@ -10,8 +10,27 @@
 
 ## Backups
 
-If you've only got one copy - you've lost your work already.
+*If you've only got one copy - you've lost your work already.*
 
+Backing up your data and work is super important.
+At best it's demoralising to lose work that you spent time on, but you could potentially lose things you can't recreate - like photos.
+
+The general rule of thumb for data storage is called 3-2-1, where you:
+
+* keep at least **3** copies of your data
+* keep the backup data on **2** different devices
+* keep at least **1** copy off site (i.e. in a different place to the other two copies).
+
+I achieve this using a NAS (network attached storage) and a cloud backup, but this is relatively expensive.
+The NAS cost makes sense to me as I use it as a home media server, along with domestic and work file synchronisation and backups.
+
+https://c2.synology.com/en-global
+
+https://www.backblaze.com/cloud-backup.html
+
+https://en.wikipedia.org/wiki/Rsync
+
+[read more ncsc](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/always-back-up-your-most-important-data)
 
 ## Security
 
@@ -22,6 +41,14 @@ If you've only got one copy - you've lost your work already.
 ### IT security
 
 ### Password manager
+
+A password manager is a great tool for storing your passwords and generating unique ones.
+Reusing passwords is dangerous because it makes it easier for hackers to (ab)use your login.
+I use [keepassxc](https://keepassxc.org/), but many others exist.
+A good password manager should have web browser integration, store your passwords encrypted, allow you to generate new passwords, etc..
+Other thing I value: being able to store encrypted notes along with passwords (e.g. recovery codes).
+
+You can [read more about password managers at the National Cyber Security Centre](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/password-managers).
 
 
 ## Organisation
