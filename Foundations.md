@@ -35,8 +35,9 @@ When choosing a platform look for features like encryption and versioning.
 
 One tool to really help with backups is [rsync](https://en.wikipedia.org/wiki/Rsync), which is a command line utility to sync two directories by only transferring differences.
 i.e. the first sync process can take a long time as all data are transferred, but subsequent syncs only transfer changed data, which is faster.
+rsync is probably the best tool to backup to an external drive.
 
-A really simple example of rsync might be:
+A simple example of rsync might be:
 
 ```
 rsync -azv /home/me/source_dir/ /media/ext_drive
