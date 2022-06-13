@@ -18,19 +18,43 @@ At best it's demoralising to lose work that you spent time on, but you could pot
 The general rule of thumb for data storage is called 3-2-1, where you:
 
 * keep at least **3** copies of your data
-* keep the backup data on **2** different devices
+* keep the backup data on at least **2** different devices
 * keep at least **1** copy off site (i.e. in a different place to the other two copies).
 
-I achieve this using a NAS (network attached storage) and a cloud backup, but this is relatively expensive.
-The NAS cost makes sense to me as I use it as a home media server, along with domestic and work file synchronisation and backups.
+I achieve this using a workstation for my primary/working data; a [NAS (network attached storage)](https://en.wikipedia.org/wiki/Network-attached_storage) for a local backup; and a cloud backup for off-site storage.
+This solution is comprehensive, but relatively expensive.
+The NAS cost makes sense to me as I use it as a home server, along with domestic and work file synchronisation and backups.
 
-https://c2.synology.com/en-global
+A low cost alternative is to use an external drive for a local backup along with cloud storage for an off-site copy.
 
-https://www.backblaze.com/cloud-backup.html
+For MAC users, [time machine ](https://en.wikipedia.org/wiki/Time_Machine_(macOS)) is a worthwhile feature to switch on, this takes snapshots of your machine.
 
-https://en.wikipedia.org/wiki/Rsync
+For off-site storage you can setup a space on a cloud platform yourself, but many companies provide encrypted backup off-the-shelf.
+Two examples are [Backblaze](https://www.backblaze.com/cloud-backup.html) and [Synology C2](https://c2.synology.com/en-global).
+When choosing a platform look for features like encryption and versioning.
 
-[read more ncsc](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/always-back-up-your-most-important-data)
+One tool to really help with backups is [rsync](https://en.wikipedia.org/wiki/Rsync), which is a command line utility to sync two directories by only transferring differences.
+i.e. the first sync process can take a long time as all data are transferred, but subsequent syncs only transfer changed data, which is faster.
+
+A really simple example of rsync might be:
+
+```
+rsync -azv /home/me/source_dir/ /media/ext_drive
+```
+
+You can [read more about flags on the man page](https://linux.die.net/man/1/rsync).
+The ones applied here:
+
+* `-a` archive mode
+* `-z` compress data during transfer
+* `-v` verbose
+
+A neat function of rsync is the `-n` flag, which makes a dry-run of the sync.
+You can redirect the output of this rsync process from the console to a file ( `> tobkup.txt` ), meaning you can investigate potential changes to your backup before they're made.
+This could be a good safeguard against ransomeware - i.e. you can check what will be backed up before changes are made.
+
+[Read more about backups at the NCSC](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/always-back-up-your-most-important-data).
+
 
 ## Security
 
