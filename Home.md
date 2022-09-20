@@ -31,6 +31,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * Working with significance (p values): <https://doi.org/10.1038/d41586-019-00857-9>.
 * Citations in markdown: <https://www.datasurg.net/2019/05/09/bibliographies-in-rstudio-markdown-are-difficult-heres-how-to-make-it-easy/>.
 * Getting your code checked and checking the work of others reduces mistakes and improves your skills. Some great tips here on code review: <https://doi.org/10.1093/aje/kwab092>.
+* [Tips for setting up Makefiles](https://tech.davis-hansson.com/p/make/).
 
 ### Software and data
 
