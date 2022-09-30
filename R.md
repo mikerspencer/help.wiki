@@ -132,7 +132,8 @@ In order to use ggplot2, you'll need your data in a [tidy format](http://vita.ha
 
 ## Modelling
 
-Guide to anova [on twitter](https://twitter.com/WeAreRLadies/status/1223790298024726528)
+* [tidymodels framework](https://www.tidymodels.org/)
+* Guide to anova [on twitter](https://twitter.com/WeAreRLadies/status/1223790298024726528)
 
 --------------------------
 
