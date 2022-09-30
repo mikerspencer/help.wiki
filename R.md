@@ -135,6 +135,54 @@ In order to use ggplot2, you'll need your data in a [tidy format](http://vita.ha
 * [tidymodels framework](https://www.tidymodels.org/)
 * Guide to anova [on twitter](https://twitter.com/WeAreRLadies/status/1223790298024726528)
 
+
+## Dashboards and reporting
+
+* [R Markdown](https://rmarkdown.rstudio.com/) blends a mix of markdown with code to create outputs in a range of formats, e.g. html, pdf, Word
+* [Quarto](https://quarto.org/) is a newer implementation of R Markdown which works better with languages other than R, e.g. Python
+* [Flexdashboard](https://pkgs.rstudio.com/flexdashboard/) is a package that uses R Markdown to create dashboards, these can be static html or interactive Shiny ones
+* [Shiny](https://shiny.rstudio.com/)
+* A number of packages exist to send html emails from R, these can include data viz and can combat dashboard fatigue (e.g. a weekly status update on a service). One package to do this is [Blastula](https://rstudio.github.io/blastula/).
+
+
+### Deploying
+
+It's possible to create many types of outputs from R.
+For pdfs, Word, images, etc. there are established practices for how we share these.
+But for dashboards (either static or interactive), these can require further infrastructure.
+
+#### Static outputs
+
+Static R Markdown and Quarto html outputs can be hosted on any webserver (e.g. Github pages).
+These files are standalone webpages (leaflet maps do require a web connection), and so can also be emailed.
+html with interactivity (i.e. Shiny based) are discussed below.
+
+R Markdown and Quarto can output in Github flavoured markdown, which renders nicely in Github's markdown interpreter.
+This is activated with `output: github_document` in R Markdown and `format: gfm` in Quarto.
+You can use this to create README files, or just host internal analysis content.
+
+#### Interactive outputs
+
+R is able to be run as a server and provide on-the-fly calculation for dashboards; this is typically achieved with the Shiny package.
+Shiny requires more infrastructure than a static html because of the R/Shiny server for the interactivity, hence you cannot use Github pages or other plain web servers.
+RStudio (the maintainer for Shiny) provide a hosting service on [shinyapps.io](https://www.shinyapps.io/), which has a number of price tiers including free.
+Use for shinyapps.io is capped on running hours users and authentication.
+
+[Shiny Server](https://shiny.rstudio.com/articles/shiny-server.html) is an open source stack which can be deployed, but this doesn't include user authentication.
+RStudio provide a paid version of Shiny Server which adds user authentication and other features.
+
+[ShinyProxy](https://www.shinyproxy.io) is a fully featured, open source host for Shiny apps.
+This includes user authentication.
+ShinyProxy takes apps packaged in Docker containers, which makes them portable for other use cases.
+Some guides for getting started with ShinyProxy:
+
+* [DigitalOcean marketplace app](https://marketplace.digitalocean.com/apps/shinyproxy)
+* [How to Dockerise Shiny apps](https://www.statworx.com/en/content-hub/blog/how-to-dockerize-shinyapps/)
+* [Rocker project](https://rocker-project.org/)
+* [Deploying apps to ShinyProxy](https://www.shinyproxy.io/documentation/deploying-apps/)
+
+
+
 --------------------------
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
