@@ -180,7 +180,7 @@ Some guides for getting started with ShinyProxy:
 * [How to Dockerise Shiny apps](https://www.statworx.com/en/content-hub/blog/how-to-dockerize-shinyapps/)
 * [Rocker project](https://rocker-project.org/)
 * [Deploying apps to ShinyProxy](https://www.shinyproxy.io/documentation/deploying-apps/)
-
+* [ShinyProxy on AWS](https://www.kenwuyang.com/en/post/deploying-shiny-apps-or-interactice-documents-with-shinyproxy-docker-and-aws/)
 
 
 --------------------------
