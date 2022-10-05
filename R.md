@@ -181,6 +181,7 @@ Some guides for getting started with ShinyProxy:
 * [Rocker project](https://rocker-project.org/)
 * [Deploying apps to ShinyProxy](https://www.shinyproxy.io/documentation/deploying-apps/)
 * [ShinyProxy on AWS](https://www.kenwuyang.com/en/post/deploying-shiny-apps-or-interactice-documents-with-shinyproxy-docker-and-aws/)
+* [Towards data science: ShinyProxy](https://towardsdatascience.com/an-open-source-solution-to-deploy-enterprise-level-r-shiny-applications-2e19d950ff35)
 
 
 --------------------------
