@@ -72,13 +72,15 @@ The tidyverse website is invaluable for working with tidyverse packages.
 
 There are many ways to read data into R. Some useful packages are:
 
+* [arrow]() for parquet, but excellent with csv too
 * [readr](http://readr.tidyverse.org/) for csv type files
 * [readxl](http://readxl.tidyverse.org/) for Excel files
 * [haven](http://haven.tidyverse.org/) for Stata and SPSS files
 
-Only readr is part of the core tidyverse, so if you need the other two you'll need to install them with:
+Only readr is part of the core tidyverse, so if you need the others you'll need to install them with:
 
 ```R
+install.packages("arrow")
 install.packages("readxl")
 install.packages("haven")
 ```
@@ -103,6 +105,20 @@ In the RStudio environment pane you'll now have a new variable called x, along w
 The same method applies to the other packages/functions mentioned in this section for reading data into R.
 **Note** that R loads data into your RAM, so the size of file you can open is limited by how much RAM you have.
 A 2 MB file takes up approximately 4 MB of RAM when loaded into R.
+
+This RAM use is one of the big advantages of using `arrow`, which uses [Apache Hive](https://en.wikipedia.org/wiki/Apache_Hive).
+Arrow can work on file(s) *without* loading them into R!
+It's even compatible with `dplyr` verbs.
+There's a comprehensive [R cookbook for Arrow](https://arrow.apache.org/cookbook/r/index.html), but here's a quick example:
+
+```R
+f = list.files(".", pattern = "csv")
+
+open_dataset(f, format = "csv") %>%
+   filter(col_x == "bananas") %>%
+   count(something) %>%
+   collect()
+```
 
 
 ## Transforming data
