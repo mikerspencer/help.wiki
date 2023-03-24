@@ -76,6 +76,25 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * Edinburgh data visualisation meetup: <https://www.meetup.com/meetup-group-vBHbCmgh/>.
 
 
+## YouTube channels
+
+(Some with multiple channels from the same team)
+
+* Linus Tech Tips: <https://www.youtube.com/@LinusTechTips>.
+* Level1Techs: <https://www.youtube.com/@Level1Techs>.
+* Christian Lempe: <https://www.youtube.com/@christianlempa>.
+* EdinbR: <https://www.youtube.com/@edinbr5235>.
+* FOSS4G: <https://www.youtube.com/@FOSS4G>.
+* FOSS4GUK: <https://www.youtube.com/@FOSS4GUK>.
+* Hans van der Kwast: <https://www.youtube.com/@HansvanderKwast>.
+* Joma Tech: <https://www.youtube.com/@jomaoppa>.
+* Jumping Rivers: <https://www.youtube.com/@jumping-rivers>.
+* Posit: <https://www.youtube.com/@PositPBC>.
+* R Consortium: <https://www.youtube.com/@RConsortium>.
+* Rasmuth Blaas: <https://www.youtube.com/@rasmusab>.
+* Richard McElreath: <https://www.youtube.com/@rmcelreath>.
+
+
 --------------------------
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
