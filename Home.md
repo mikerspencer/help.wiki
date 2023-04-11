@@ -44,6 +44,8 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * Choosing a licence: <https://choosealicense.com/>.
 * Licensing research data: <https://www.openaire.eu/how-do-i-license-my-research-data>.
 * A research institution framework for publishing open code: <https://doi.org/10.7287/peerj.preprints.27762v1>.
+* Code reviews in the tidy team: <https://tidyverse.github.io/code-review/>.
+
 
 ### Data visualisation
 
