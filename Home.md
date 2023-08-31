@@ -38,7 +38,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 
 * How to name files (Jenny Bryan): https://speakerdeck.com/jennybc/how-to-name-files
 * Tidy data will help! <http://dx.doi.org/10.18637/jss.v059.i10>.
-* How to organise data in spreadsheets: <https://doi.org/10.7287/peerj.preprints.3183v1>.
+* How to organise data in spreadsheets: <https://doi.org/10.1080/00031305.2017.1375989>.
 * How to share data for collaboration: <https://doi.org/10.7287/peerj.preprints.3139v3>.
 * How to licence academic software: <https://doi.org/10.1371/journal.pcbi.1002598>.
 * Choosing a licence: <https://choosealicense.com/>.
