@@ -52,12 +52,13 @@ This wiki is hosted on a site called Github, which is used for version control; 
 
 * Little of visualisation of design: <http://www.visualisingdata.com/2016/03/little-visualisation-design/>.
 * Fundamentals of Data Visualization: <http://serialmentor.com/blog/2018/1/23/fundamentals-of-data-visualization>.
+* Royal Statistical Society visualisation guide: <https://github.com/mikerspencer/help.wiki.git>.
 * Office National Statistics (ONS) table and graphs guide: <https://gss.civilservice.gov.uk/wp-content/uploads/2018/03/Effective-Tables-and-Charts-in-official-statistics-Edition-2.1-February-2018-4.pdf>.
 * Home office posters on designing for accessibility: <https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf>.
 * How the BBC use R for graphics: <https://medium.com/bbc-visual-and-data-journalism/how-the-bbc-visual-and-data-journalism-team-works-with-graphics-in-r-ed0b35693535>.
 * Improving graphics in the Economist: <https://medium.economist.com/mistakes-weve-drawn-a-few-8cdd8a42d368>.
 * Resources for colouring figures:
-    - Perils of rainbows: <http://doi.org/10.1109/MCG.2007.46>
+    - Perils of rainbows: <http://doi.org/10.1109/MCG.2007.46>.
     - Visualisations for colourblindness: <https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html>.
     - Colour palettes for sequential, diverging and qualitative data: <http://colorbrewer2.org/>.
 * Plunger plots are a scourge! [Neat gif](http://doi.org/10.5281/zenodo.574883) showing why they are horrendous and a [full paper](https://doi.org/10.1111/j.1476-5381.2011.01251.x).
@@ -85,6 +86,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 
 * Linus Tech Tips: <https://www.youtube.com/@LinusTechTips>.
 * Level1Techs: <https://www.youtube.com/@Level1Techs>.
+* Veronica Explains: <https://www.youtube.com/@VeronicaExplains>.
 * Christian Lempe: <https://www.youtube.com/@christianlempa>.
 * EdinbR: <https://www.youtube.com/@edinbr5235>.
 * FOSS4G: <https://www.youtube.com/@FOSS4G>.
