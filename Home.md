@@ -13,7 +13,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * [Databases](SQL)
 
 
-## Other resources
+## Broader guides
 
 * The Turing Way - a guide to reproducible data science: <https://the-turing-way.netlify.app>.
 * Material to learn stats and coding (datascience): <https://datasciencebox.org/>.
@@ -23,7 +23,13 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * Code of practice for statistics: <https://code.statisticsauthority.gov.uk/>
 
 
-### Workflows and reproducibility
+## Career development
+
+* I wish I'd read Robinson and Nolis' book sooner than I did! [Building a career in data science](https://www.oreilly.com/library/view/build-a-career/9781617296246/)
+* Tanya Reilly has lots of amazing information, but her [being glue article](https://www.noidea.dog/glue) really stands out.
+* Will Larson has a website and accompanying book on technical career development, with lots of examples. [staffeng.com](https://staffeng.com/)
+
+## Workflows and reproducibility
 
 * Arguments for saving time and making science reproducible: <http://doi.org/10.1038/s41559-017-0160>.
 * This is a great paper on scientific workflows: <https://doi.org/10.1371/journal.pcbi.1005510>.
@@ -34,7 +40,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * Getting your code checked and checking the work of others reduces mistakes and improves your skills. Some great tips here on code review: <https://doi.org/10.1093/aje/kwab092>.
 * [Tips for setting up Makefiles](https://tech.davis-hansson.com/p/make/).
 
-### Software and data
+## Software and data
 
 * How to name files (Jenny Bryan): https://speakerdeck.com/jennybc/how-to-name-files
 * Tidy data will help! <http://dx.doi.org/10.18637/jss.v059.i10>.
@@ -48,7 +54,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * More code reviews in the tidy team! With videos: <https://www.tidyverse.org/blog/2023/06/code-review-principles/>.
 
 
-### Data visualisation
+## Data visualisation
 
 * Little of visualisation of design: <http://www.visualisingdata.com/2016/03/little-visualisation-design/>.
 * Fundamentals of Data Visualization: <http://serialmentor.com/blog/2018/1/23/fundamentals-of-data-visualization>.
@@ -63,7 +69,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
     - Colour palettes for sequential, diverging and qualitative data: <http://colorbrewer2.org/>.
 * Plunger plots are a scourge! [Neat gif](http://doi.org/10.5281/zenodo.574883) showing why they are horrendous and a [full paper](https://doi.org/10.1111/j.1476-5381.2011.01251.x).
     
-### Posters
+## Posters
 
 * The art of the scientific poster: <https://prezi.com/knlu5ybepqc6/the-art-of-the-scientific-poster/> is a presentation by Iain Woodhouse from the School of GeoSciences. Lots of good ideas about arranging content and attracting people to your poster.
 * Making posters with Scribus: <http://all-geo.org/volcan01010/2012/04/conference_posters_with_scribus/>. This page explains why PowerPoint is a bad tool for poster design and offers a free and open source alternative.
