@@ -90,7 +90,6 @@ This wiki is hosted on a site called Github, which is used for version control; 
 
 (Some with multiple channels from the same team)
 
-* Linus Tech Tips: <https://www.youtube.com/@LinusTechTips>.
 * Level1Techs: <https://www.youtube.com/@Level1Techs>.
 * Veronica Explains: <https://www.youtube.com/@VeronicaExplains>.
 * Christian Lempe: <https://www.youtube.com/@christianlempa>.
