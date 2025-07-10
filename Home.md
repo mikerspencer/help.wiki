@@ -56,6 +56,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 
 ## Data visualisation
 
+* [TidyTuesday](https://github.com/rfordatascience/tidytuesday) is an R and Python community for sharing visualisations from core datasets.
 * Little of visualisation of design: <http://www.visualisingdata.com/2016/03/little-visualisation-design/>.
 * Fundamentals of Data Visualization: <http://serialmentor.com/blog/2018/1/23/fundamentals-of-data-visualization>.
 * Royal Statistical Society visualisation guide: <https://github.com/mikerspencer/help.wiki.git>.
