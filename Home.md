@@ -11,6 +11,7 @@ This wiki is hosted on a site called Github, which is used for version control; 
 * [Version control with Git](Git) Here's a strong argument for using it: <https://peerj.com/preprints/3159.pdf>
 * [Data analysis with R](R)
 * [Databases](SQL)
+* [Career](Career)
 
 
 ## Broader guides
