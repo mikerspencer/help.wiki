@@ -2,7 +2,6 @@
 
 ## Software
 
-| --- | --- |
 | Name | Need |
 | --- | --- |
 | [Logseq](https://logseq.com/) | To manage knowledge |
