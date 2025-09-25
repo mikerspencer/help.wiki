@@ -5,6 +5,7 @@
 | Name | Need |
 | --- | --- |
 | [Logseq](https://logseq.com/) | To manage knowledge |
+| [Keepassxc](https://keepassxc.org/) | Password manager |
 | [Git](https://git-scm.com/) | To manage code development |
 | [Meld](https://meldmerge.org/) | For file and directory comparisons |
 | [Bash](https://www.gnu.org/software/bash/) | To manage and manipulate (many) files |
