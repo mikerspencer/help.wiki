@@ -19,17 +19,18 @@ The example is a minimum working model to enable a data analysis or science team
 
 ```mermaid
 
-flowchart
+flowchart TD
 
-S@{ shape: lin-cyl, label: "**Storage**" } --- C@{ shape: rect, label: "**Compute**" }
-C --- VC@{ shape: cloud, label: "**Code management**" }
-MD@{ shape: docs, label: "**Data descriptions**" }
+A@{ shape: manual-input, label: "**Analysts**"} --- VC@{ shape: cloud, label: "**Code management**" }
+A --- C@{ shape: rect, label: "**Compute**" }
+A --- MD@{ shape: docs, label: "**Data descriptions**" }
+
+C --- S@{ shape: lin-cyl, label: "**Storage**" }
+C --- VC
 C --- O@{ shape: docs, label: "**Output**" }
-C --- A@{ shape: manual-input, label: "Analysts"}
-MD --- A
-VC ---  A
-O --- A
 VC --- MD
-O --- Au(Audience)
+
+O --- A
+O --- Au(**Audience**)
 Au --- MD
 ```
