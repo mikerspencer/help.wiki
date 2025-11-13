@@ -28,6 +28,7 @@ C --- O@{ shape: docs, label: "**Output**" }
 C --- A@{ shape: manual-input, label: "Analysts"}
 MD --- A
 VC ---  A
+O --- A
 VC --- MD
 O --- Au(Audience)
 Au --- MD
