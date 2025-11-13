@@ -19,7 +19,7 @@ The example is a minimum working model to enable a data analysis or science team
 
 ```mermaid
 
-flowchart TD
+flowchart
 
 S@{ shape: lin-cyl, label: "**Storage**" } --- C@{ shape: rect, label: "**Compute**" }
 C --- VC@{ shape: cloud, label: "**Code management**" }
