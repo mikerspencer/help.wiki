@@ -11,6 +11,8 @@ The example is a minimum working model to enable a data analysis or science team
 * **Code management**
 * **Data descriptions**
 * **Output**
+* **Analysts**
+* **Audience**
 
 
 ## Diagram
@@ -23,8 +25,10 @@ S@{ shape: lin-cyl, label: "**Storage**" } --- C@{ shape: rect, label: "**Comput
 C --- VC@{ shape: cloud, label: "**Code management**" }
 MD@{ shape: docs, label: "**Data descriptions**" }
 C --- O@{ shape: docs, label: "**Output**" }
-C --- A@{ shape: manual-input, label: "User Input"}
-MD --- A@{ shape: manual-input, label: "User Input"}
-VC ---  A@{ shape: manual-input, label: "User Input"}
+C --- A@{ shape: manual-input, label: "Analysts"}
+MD --- A
+VC ---  A
+VC --- MD
 O --- Au(Audience)
+Au --- MD
 ```
