@@ -34,3 +34,12 @@ O --- A
 O --- Au(**Audience**)
 Au --- MD
 ```
+
+
+## Opinionated examples
+
+### R
+
+### Python
+
+### Advanced agnostic
